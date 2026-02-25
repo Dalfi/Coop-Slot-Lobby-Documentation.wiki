@@ -29,7 +29,7 @@ Current Values:
   * OPERATIONS MASTER SERGEANT
   * OPERATIONS SERGEANT
 
-For custom localization of these values use the following template for your stringID's: <your Prefix or CSL->Position_<PositionValue (replace spaces with "_")> for example this will give the stringID `CSL-Position_CAPTAIN` for the position Captain.
+For custom localization of these values use the following template for your stringID's: [your Prefix or CSL-]Position_[PositionValue (replace spaces with "_")] for example this will give the stringID `CSL-Position_CAPTAIN` for the position Captain.
 
 ## CSL_ERank
 Current Values:
