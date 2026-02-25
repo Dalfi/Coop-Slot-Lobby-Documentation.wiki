@@ -12,5 +12,5 @@
   * teleport system
   * healing players
 
-### Dependencys:
+### Dependencies:
 * COALITION VON
