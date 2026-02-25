@@ -1,4 +1,3 @@
-# Mission Configuration
 This documentation will guide you through the essential steps needed to create missions with CSL efficiently and correctly.
 
 To setup a mission with CSL you need the following prerequisites:
