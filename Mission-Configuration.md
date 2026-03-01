@@ -42,6 +42,7 @@ Base mission settings are defined on the `CSL_Lobby` entity. For ease of use a p
 
 On the Gamemode there are the following unique settings available:
 - **CSL - General**
+  - **Allow Start Without Admin:** Allow Lobby Stages to progress without an admin present
   - **Disable chat:** Disable chat messages except tickets & messages from admins
   - **Use Debriefing:** Should this mission go to Debriefing at the end?
   - **Faction Key:** Faction key for the player faction
