@@ -16,7 +16,6 @@ Each slot has the following properties:
 - **Rank:** Rank that people of that slot should have (mostly cosmetic for now)
 - **Icon:** Icon that should be shown in the lobby for the slot
 - **Prefab:** Character prefab for the slot (can be fully equipped already)
-- **Additional gear:** weapons, clothing & misc inventory items. Will replace or be added on top of gear already persistent on the prefab.
 - **Has game master:** Players on those slots automatically get game master rights awarded to them.
 
 In the default config files shipped with CSL are minimal (`CSL_Global_Slot_Config.conf`, `PLAYERFACTIONSlotlistConfig.conf` and `CIVSlotlistConfig.conf`). To make it useable it's necessary to define the character prefabs for the slot types you plan to use.
