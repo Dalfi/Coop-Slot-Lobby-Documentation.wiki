@@ -2,6 +2,8 @@
 ![Lobby Briefing Admin](https://github.com/Dalfi/Coop-Slot-Lobby-Documentation/blob/main/Images/Lobby_Briefing_Admin.jpg)
 In the header element admins can allways switch to all menus no matter in which state the mission currently is. Additionally admins see an extra button (play icon) to advance the mission to the next state.
 
+> Note if the mission is configured that no admin is needed to start the button to advance to the next state is visible for all players.
+
 # Slotting Menu
 ![Lobby Slotting Admin](https://github.com/Dalfi/Coop-Slot-Lobby-Documentation/blob/main/Images/Lobby_Slotting_Admin.jpg)
 On the slotting menu admins have the following additional functionalities available:
