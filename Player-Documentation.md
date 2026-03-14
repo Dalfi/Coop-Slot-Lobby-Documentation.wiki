@@ -19,3 +19,7 @@ This screen is shown while your character gets initialized and setup. Afterwards
 
 # In Session
 The slotlist can be opened again with the keybinding "Open Lobby" _(default Hold U)_. Afterwards with a press on the game button in the header you can switch back to the game with your selected slot.
+
+## Chat Commands
+As a player you can execute the following chat command:
+- **"/admin"** or **"/a"** with this command you can create a ticket for the admins.
