@@ -59,7 +59,7 @@ On the Gamemode there are the following unique settings available:
   - **Time To Respawn:** Time To Respawn in Seconds
 - **CSL - Localization**
   - **Localize Positions:** Should slot positions be localized?
-  - **Localization Prefix:** Only needs to be defined if the setting "Localize Positions" is enabled. In that case you can provide your own localization data. Go [here](https://github.com/Dalfi/Coop-Slot-Lobby-Documentation/wiki/Technical-Documentation#csl_eposition) for an explanation on how to accomplish this.
+  - **Localization Prefix:** Only needs to be defined if the setting "Localize Positions" is enabled. In that case you can provide your own localization data. Go [here](https://github.com/Dalfi/Coop-Slot-Lobby-Documentation/wiki/Technical-Documentation#csl_eposition) for an explanation on how to accomplish this. > Note I will never implement localization for the positions directly in CSL.
 
 ### Spawn Points
 It is necessary to define a spawn point for each group that is configured in the "Player Faction Slots" and "Civ Slots" lists. 
