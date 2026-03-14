@@ -23,20 +23,20 @@ In the default config files shipped with CSL are minimal (`CSL_Global_Slot_Confi
 Note there is a global slot config which needs to be identically modified to the Playerfaction and the civ files *(this may change in the future so it’s only one slot list config)*.
 
 ### SlottingGroups Config
-In slotting groups, you can define you group template with the positions that should be available. All current implemented positions can be found here.
+In slotting groups, you can define you group template with the positions that should be available. All current implemented positions can be found [here](https://github.com/Dalfi/Coop-Slot-Lobby-Documentation/wiki/Technical-Documentation#csl_eposition).
 If additional positions are needed create an issue on this GitHub repository and we will add those.
 
 ### Freq Config - CVON
-With CVON it is possible to define default radio frequency for groups this is done in the configuration file `CSL_Frequency_Config.conf` this is setup as an example.
-If you do not wish for this to happen then you have to remove the link to the config file on the component `CVON_VONGameModeComponent` which can be found on the gamemode entity.
+With CVON it is possible to define default radio frequency for groups this is done in the configuration file `CSL_Frequency_Config.conf` this is setup as an example configuration.
+If you do not want this feature then you have to remove the link to the config file on the component `CVON_VONGameModeComponent` which can be found on the gamemode entity.
 
 # Mission Configuration File
-In the Lobby mod exits a template for mission configuration files (`Missions/CSL_BaseMissionConfig.conf`). You can create your own or inherit from the base one.
+The Lobby mod includes a template for mission configuration files (`Missions/CSL_BaseMissionConfig.conf`). You can create your own or inherit from the base one.
 From the mission configuration CSL reads the mission name and the author fields.
 
 # Mission - World
 ### Gamemode
-Base mission settings are defined on the `CSL_Lobby` entity. For ease of use a prefab with all necessary child entities can be found in the `Prefabs/Systems` folder.
+Base mission settings are defined on the `CSL_Lobby` gamemode entity. For ease of use a prefab with all necessary child entities can be found in the `Prefabs/Systems` folder.
 
 ![CSL_Lobby overview](https://github.com/Dalfi/Coop-Slot-Lobby-Documentation/blob/main/Images/CSL_Lobby.jpg)
 
@@ -59,7 +59,7 @@ On the Gamemode there are the following unique settings available:
   - **Time To Respawn:** Time To Respawn in Seconds
 - **CSL - Localization**
   - **Localize Positions:** Should slot positions be localized?
-  - **Localization Prefix:** Only needs to be defined if the setting "Localize Positions" is enabled. In that case you can provide your own localization data. Go here for an explanation on how to accomplish this.
+  - **Localization Prefix:** Only needs to be defined if the setting "Localize Positions" is enabled. In that case you can provide your own localization data. Go [here](https://github.com/Dalfi/Coop-Slot-Lobby-Documentation/wiki/Technical-Documentation#csl_eposition) for an explanation on how to accomplish this.
 
 ### Spawn Points
 It is necessary to define a spawn point for each group that is configured in the "Player Faction Slots" and "Civ Slots" lists. 
@@ -69,7 +69,7 @@ In the Component `CSL_SpawnPointComponent` you define the faction and the callsi
 ![CSL_SpawnPointComponent overview](https://github.com/Dalfi/Coop-Slot-Lobby-Documentation/blob/main/Images/CSL_SpawnpointComponent.jpg)
 
 It’s possible to let multiple groups spawn at the same point, but some code changes are needed to accomplish this.
-In this case you need to override the function `CSL_RespawnManager.NormalizeSquadCallSign`. An example of this is implemented in the basic test mission.
+In this case you need to override the function `CSL_RespawnManager.NormalizeSquadCallSign`. An example of this implementation can be found in the basic test mission.
 
 > If you test your mission and you spawn in the lower left corner of the map then no valid spawn point was found.
 
