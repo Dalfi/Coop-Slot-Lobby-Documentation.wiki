@@ -4,7 +4,7 @@ To setup a mission with CSL you need the following prerequisites:
 - Faction with prefabs for each planed slot type (for example squad leader or rifleman)
 - Base Variant of map without gamemode entities already present (for example `ArmaReforger/worlds/Arland/Arland.ent`)
 
-## Configuration Files
+# Configuration Files
 
 ### Gear/Slotlist Config
 In the folder `Config/Gear` you find 5 configuration files that need to be adjusted. 
@@ -30,11 +30,11 @@ If additional positions are needed create an issue on this GitHub repository and
 With CVON it is possible to define default radio frequency for groups this is done in the configuration file `CSL_Frequency_Config.conf` this is setup as an example.
 If you do not wish for this to happen then you have to remove the link to the config file on the component `CVON_VONGameModeComponent` which can be found on the gamemode entity.
 
-## Mission Configuration File
+# Mission Configuration File
 In the Lobby mod exits a template for mission configuration files (`Missions/CSL_BaseMissionConfig.conf`). You can create your own or inherit from the base one.
 From the mission configuration CSL reads the mission name and the author fields.
 
-## Mission - World
+# Mission - World
 ### Gamemode
 Base mission settings are defined on the `CSL_Lobby` entity. For ease of use a prefab with all necessary child entities can be found in the `Prefabs/Systems` folder.
 
@@ -77,3 +77,6 @@ In this case you need to override the function `CSL_RespawnManager.NormalizeSqua
 At the end your mission layers should look something like this:
  
 ![Overview of the world layers of the test mission](https://github.com/Dalfi/Coop-Slot-Lobby-Documentation/blob/main/Images/WorldLayers.jpg)
+
+## Map Markers
+TO-DO - system is pending a rework documentation follows afterwards.
