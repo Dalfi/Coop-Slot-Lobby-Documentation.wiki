@@ -1,6 +1,6 @@
 # Advance Gamestate
 ![Lobby Briefing Admin](https://github.com/Dalfi/Coop-Slot-Lobby-Documentation/blob/main/Images/Lobby_Briefing_Admin.jpg)
-In the header element admins can allways switch to all menus no matter in which state the mission currently is. Additionally admins see an extra button (play icon) to advance the mission to the next state.
+In the header element admins can always switch to all menus no matter in which state the mission currently is. Additionally admins see an extra button (play icon) to advance the mission to the next state.
 
 > Note if the mission is configured that no admin is needed to start the button to advance to the next state is visible for all players.
 
@@ -24,7 +24,7 @@ This menu contains a list of all players. Select the player that needs to be hea
 
 ## Hint Menu
 ![Lobby Slotting Admin](https://github.com/Dalfi/Coop-Slot-Lobby-Documentation/blob/main/Images/AdminMenu_Hint.jpg)
-This menu contains a list of all players and a list of all factions. It allows to send hint messages to different selections of players via the buttons bellow the textfield.
+This menu contains a list of all players and a list of all factions. It allows to send hint messages to different selections of players via the buttons bellow the text field.
 
 ## Teleport Menu
 ![Lobby Slotting Admin](https://github.com/Dalfi/Coop-Slot-Lobby-Documentation/blob/main/Images/AdminMenu_Teleport.jpg)
