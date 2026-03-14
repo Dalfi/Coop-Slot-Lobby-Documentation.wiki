@@ -1,6 +1,6 @@
 # Briefing Menu
 ![CSL_Lobby Briefing Menu](https://github.com/Dalfi/Coop-Slot-Lobby-Documentation/blob/main/Images/Lobby_Briefing.jpg)
-On the start of a mission the briefing menu opens. In the header there is allways the current gamestage visible.
+At the start of a mission the briefing menu opens. In the header there is allways the current gamestage visible.
 The briefing menu consists priarilly of a map screen. On the right side there is a list of all currently connected players. Admins are displayed in red here. On the left side there is a list of mission descriptions that can be viewed.
 
 # Slotting Menu
