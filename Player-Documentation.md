@@ -23,3 +23,7 @@ The slotlist can be opened again with the keybinding "Open Lobby" _(default Hold
 ## Chat Commands
 As a player you can execute the following chat command:
 - **"/admin"** or **"/a"** with this command you can create a ticket for the admins.
+
+## Respawn Menu
+![CSL_Lobby Respawn Menu](https://github.com/Dalfi/Coop-Slot-Lobby-Documentation/blob/main/Images/Lobby_Respawn.jpg)
+If respawns are enabled in your mission a respawn menu will show. Currently players will allways respawn at the inital spawn point. The Menu itself shows a timer on the top and a map for overview.
